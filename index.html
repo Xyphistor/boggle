@@ -39,7 +39,7 @@
   // The game is in the part after #, which browsers never send to the web site.
   function show() {
     const code = location.hash.slice(1);
-    const ok = /^[A-Z2-7]{20,}(-[A-Z2-7]{16,})?$/.test(code);
+    const ok = /^([A-Z2-7]{20,}|1[0-9A-Za-z]{20,})(-[A-Z2-7]{16,})?$/.test(code);
     document.getElementById('game').hidden = !ok;
     document.getElementById('none').hidden = ok;
     if (ok) document.getElementById('open').href =
